@@ -8,4 +8,4 @@ Script desarrollado en Python utilizando Netmiko para:
 - Registro de eventos mediante logging.
 - Uso de variables de entorno para credenciales.
 
-Autor: Tu Nombre
+Autor:Operador de red Samuel Bustos
